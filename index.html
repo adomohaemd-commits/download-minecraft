@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحميل لعبة ماين كرافت - Minecraft Download</title>
+    <style>
+        /* CSS Formatting */
+        :root {
+            --primary-color: #528020;
+            --primary-hover: #416819;
+            --dark-bg: #1e1e1e;
+            --card-bg: #2d2d2d;
+            --text-light: #ffffff;
+            --text-gray: #b3b3b3;
+            --accent-gold: #ffaa00;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background-color: #111;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-gold);
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            margin-right: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1627856013091-fed6e4e30025?q=80&w=1200') center/cover;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .btn-download {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.9rem 2.5rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn-download:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1000px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--accent-gold);
+        }
+
+        /* Grid Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-right: 4px solid var(--primary-color);
+        }
+
+        .card h3 {
+            margin-bottom: 0.8rem;
+            color: var(--text-light);
+        }
+
+        .card p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+
+        /* Requirements Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--card-bg);
+            margin-bottom: 3rem;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: right;
+            border-bottom: 1px solid #444;
+        }
+
+        th {
+            background-color: #222;
+            color: var(--accent-gold);
+        }
+
+        /* Download Section Box */
+        .download-box {
+            background-color: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #444;
+        }
+
+        .counter-text {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: var(--accent-gold);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 4rem;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="logo">MINECRAFT ARAB</div>
+        <nav>
+            <a href="#about">عن اللعبة</a>
+            <a href="#requirements">المتطلبات</a>
+            <a href="#download">التحميل</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>حمل لعبة ماين كرافت الآن</h1>
+        <p>ابنِ عالمك الخاص واستكشف مغامرات لا حصر لها في أحدث إصدارات ألعاب البناء والبقاء.</p>
+        <a href="#download" class="btn-download">انتقل لروابط التحميل</a>
+    </section>
+
+    <div class="container">
+
+        <!-- Features Section -->
+        <h2 class="section-title" id="about">مميزات اللعبة</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>عالم غير محدود</h3>
+                <p>توليد عوالم افتراضية متجددة وبلا حدود تحتوي على بيئات متنوعة وكهوف مليئة بالمغامرات.</p>
+            </div>
+            <div class="card">
+                <h3>أوضاع لعب متعددة</h3>
+                <p>اختر بين وضع البقاء (Survival) لمواجهة المخاطر، أو وضع الإبداع (Creative) للبناء الحر.</p>
+            </div>
+            <div class="card">
+                <h3>اللعب الجماعي</h3>
+                <p>انضم لآلاف السيرفرات العالمية وشارك أصدقاءك البناء والمواجهات في بيئة تفاعلية.</p>
+            </div>
+        </div>
+
+        <!-- System Requirements -->
+        <h2 class="section-title" id="requirements">متطلبات التشغيل (PC)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>المواصفات</th>
+                    <th>الحد الأدنى (Minimum)</th>
+                    <th>اليوصى به (Recommended)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>المعالج (CPU)</td>
+                    <td>Intel Core i3-3210 / AMD A8-7600</td>
+                    <td>Intel Core i5-4690 / AMD A10-7800</td>
+                </tr>
+                <tr>
+                    <td>الذاكرة (RAM)</td>
+                    <td>4 GB</td>
+                    <td>8 GB</td>
+                </tr>
+                <tr>
+                    <td>كرت الشاشة (GPU)</td>
+                    <td>Intel HD Graphics 4000 / Nvidia GeForce 400 series</td>
+                    <td>Nvidia GeForce 700 series / AMD Radeon R7 series</td>
+                </tr>
+                <tr>
+                    <td>مساحة التخزين</td>
+                    <td>1 GB (أقراص SSD تُفضل)</td>
+                    <td>4 GB SSD</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Download Box Section -->
+        <h2 class="section-title" id="download">منطقة التحميل</h2>
+        <div class="download-box">
+            <h3>تحميل اللعبة من المصدر الرسمي</h3>
+            <p style="margin: 1rem 0; color: var(--text-gray);">اضغط على الزر أدناه لبدء التنزيل المباشر مشفر وآمن.</p>
+            <a href="https://www.minecraft.net/download" target="_blank" class="btn-download" id="downloadBtn">تحميل الآن (Minecraft Launcher)</a>
+            <p class="counter-text" id="counterText">تم التحميل أكثر من 15,400 مرة هذا الشهر</p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 - موقع تعليمی غير رسمي لـ Minecraft. العلامات التجارية ملك لشركة Mojang Studios.</p>
+    </footer>
+
+    <!-- JavaScript Interactive Element -->
+    <script>
+        // زيادة عداد التحميلات عند النقر بشكل تفاعلي
+        const downloadBtn = document.getElementById('downloadBtn');
+        const counterText = document.getElementById('counterText');
+        let downloads = 15400;
+
+        downloadBtn.addEventListener('click', () => {
+            downloads++;
+            counterText.textContent = `تم التحميل أكثر من ${downloads.toLocaleString('ar-EG')} مرة هذا الشهر`;
+        });
+    </script>
+</body>
+</html>
